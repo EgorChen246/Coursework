@@ -1,0 +1,7 @@
+python -m pip install pandas numpy scipy scikit-learn matplotlib ipython ipykernel jupyter streamlit plotly
+
+python -m streamlit run Base/dashboard/app.py
+
+python -m streamlit run dashboard/app.py
+
+Local URL: http://localhost:8501
